@@ -1,0 +1,6 @@
+streamlit
+openai-whisper
+reportlab
+pandas
+numpy
+plotly
